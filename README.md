@@ -1,70 +1,52 @@
-# QR Code Generator
+# 🚀 QR Code Generator
 
-A beautifully designed web application for generating high-quality QR codes instantly. Built with Python, Flask, and Vanilla JavaScript.
+A simple web application to generate QR codes from text or URLs instantly.
 
-This tool is especially useful for quickly converting URLs, contact information, or any text data into scannable QR codes that you can download and use anywhere. A great application of data encoding mechanisms visually mapped into accessible endpoints.
+![Project Status](https://img.shields.io/badge/Status-Completed-success)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
-## Features
+---
 
-- **Instant Generation:** Creates QR codes using an efficient backend pipeline
-- **Direct Download:** One-click download of the generated QR code in PNG format
-- **Responsive UI:** Clean, modern interface designed specifically for minimal friction
-- **High Error Correction:** Configured to produce resilient QR codes that scan easily even if slightly damaged
-- **Security:** Complete local separation; data is processed via server API and immediately returned without persistence
+## 🌟 Features
 
-## How It Works
+- [x] Generate QR codes instantly\n- [x] Download generated QR codes as images\n- [x] Responsive design
 
-```mermaid
-flowchart TD
-    A[User Enters URL/Text] --> B[Clicks Generate]
-    B --> C[Fetch Request POST /generate]
-    C --> D[Flask Backend Receives JSON]
-    D --> E[Python 'qrcode' Library Creates Matrix]
-    E --> F[Pillow Converts Matrix to PNG Buffer]
-    F --> G[Flask Returns Binary Image Data]
-    G --> H[Frontend JavaScript Ingests Blob]
-    H --> I[Creates Object URL]
-    I --> J[Displays Image in Browser]
-    J --> K[User Can Click Download]
-```
+## 🛠️ Tech Stack
 
-## Getting Started
+- **JavaScript**\n- **HTML**\n- **CSS**\n- **QR Code API**
 
-### Prerequisites
+---
 
-- Python 3.7 or higher
-- pip (Python package list manager)
+## 🚀 How to Download & Run
 
-### Installation
+Follow these steps to set up the project on your local machine.
 
-```bash
-git clone https://github.com/Darkshaz/qr-generator.git
-cd qr-generator
-pip install -r requirements.txt
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Aliffhafizirosdi/qr-generator.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd qr-generator
+   ```
+3. Open `index.html` in your web browser.
 
-### Running the App
+---
 
-```bash
-python app.py
-```
+## 💻 Code Structure
 
-The application will be available at `http://localhost:8000`
+A quick overview of the main files in this repository:
 
-## Usage
+- `index.html` / `app.py` / `server.js` - Entry point of the application
+- `style.css` - Main stylesheet
+- `app.js` / `scripts/` - Main logic and interactions
 
-1. Open the application in your browser
-2. Paste any link, text, or data into the text area
-3. Click "Generate QR Code" (or press Ctrl+Enter)
-4. A high-resolution QR code preview will appear
-5. Click "Download PNG" to save the image to your computer
+---
 
-## Tech Stack
+## 👤 Author
 
-- **Backend:** Python, Flask, `qrcode`, `pillow`
-- **Frontend:** HTML5, CSS3 (Custom Design System), JavaScript (Fetch API, Blob Management)
-- **Icons:** FontAwesome
+**Aliff Hafizi**
+- Website: [aliffhafizi.my](https://www.aliffhafizi.my)
+- GitHub: [@Aliffhafizirosdi](https://github.com/Aliffhafizirosdi)
 
-## License
-
-MIT License
+*If you found this project helpful, please consider giving it a ⭐ on GitHub!*
