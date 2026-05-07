@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <i class="fas fa-qrcode logo-icon"></i>
+            <h1>QR Code Generator</h1>
+            <p>Generate high-quality QR codes for URLs, text, or contact info.</p>
+        </div>
+
+        <div class="main-content">
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="qrData">Enter URL or Text</label>
+                    <textarea id="qrData" placeholder="https://example.com" rows="4"></textarea>
+                </div>
+                
+                <button id="generateBtn" class="btn btn-primary">
+                    <i class="fas fa-magic"></i> Generate QR Code
+                </button>
+            </div>
+
+            <div class="output-section">
+                <div id="qrPlaceholder" class="qr-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Your QR Code will appear here</p>
+                </div>
+                
+                <div id="qrResult" class="qr-result hidden">
+                    <img id="qrImage" src="" alt="Generated QR Code">
+                    <button id="downloadBtn" class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Download PNG
+                    </button>
+                </div>
+                
+                <div id="loadingIndicator" class="loading hidden">
+                    <i class="fas fa-spinner fa-spin"></i> Generating...
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with Python, Flask, and qrcode library.</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
